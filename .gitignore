@@ -8,8 +8,7 @@
 # testing
 /coverage
 
-# production
-/build
+# production (build/ se versiona: el entregable incluye la web compilada)
 
 # misc
 .DS_Store
