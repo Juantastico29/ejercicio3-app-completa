@@ -1,0 +1,18 @@
+<lint-module
+    format="1"
+    dir="C:\Users\EQUIPO\Desktop\Ejercicios examen\ejercicio3-app-completa\cordova\platforms\android\app"
+    name=":app"
+    type="APP"
+    maven="Examen Ejercicio 3:app:unspecified"
+    agpVersion="8.10.1"
+    buildFolder="build"
+    bootClassPath="C:\Users\EQUIPO\AppData\Local\Android\Sdk\platforms\android-36\android.jar;C:\Users\EQUIPO\AppData\Local\Android\Sdk\build-tools\36.1.0\core-lambda-stubs.jar"
+    javaSourceLevel="11"
+    compileTarget="android-36"
+    neverShrinking="true">
+  <lintOptions
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>
