@@ -1,7 +1,6 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
-/node_modules
+# dependencies (node_modules se versiona a petición del entregable)
 /.pnp
 .pnp.js
 
