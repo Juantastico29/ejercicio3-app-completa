@@ -91,7 +91,7 @@ firebase deploy --only firestore:rules,storage
 $env:CI='true'; npm test -- --watchAll=false
 ```
 
-3 suites / 9 tests: sesión, login, registro, logout, error de autenticación, validación, rechazo de >5 MB y subida completa (Storage + Firestore).
+3 suites / 10 tests: sesión, login, registro, logout, error de autenticación, validación, rechazo de >5 MB, subida completa (Storage + Firestore) y vista previa de la imagen tras la subida.
 
 ## Paso 3 — Android Studio, Gradle y Cordova ✅
 
