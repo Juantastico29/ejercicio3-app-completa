@@ -74,7 +74,12 @@ class FormularioStorage extends Component {
       return;
     }
 
-    this.setState({ subiendo: true, mensajeError: "", mensajeExito: "" });
+    this.setState({
+      subiendo: true,
+      mensajeError: "",
+      mensajeExito: "",
+      urlDescarga: ""
+    });
 
     try {
       const rutaArchivo = `uploads/${Date.now()}_${this.state.archivo.name}`;
@@ -100,7 +105,7 @@ class FormularioStorage extends Component {
           titulo: "",
           descripcion: "",
           archivo: null,
-          esImagen: false,
+          // Conservamos esImagen para que la vista previa siga visible tras subir.
           urlDescarga: url,
           subiendo: false,
           mensajeExito:

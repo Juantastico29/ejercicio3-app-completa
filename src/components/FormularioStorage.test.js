@@ -103,3 +103,15 @@ test("sube el archivo y guarda los metadatos en Firestore", async () => {
   expect(collection).toHaveBeenCalledWith(expect.anything(), "publicaciones_storage");
   expect(serverTimestamp).toHaveBeenCalled();
 });
+
+test("muestra la vista previa de la imagen después de subirla", async () => {
+  render(<FormularioStorage usuario={{ email: "alumno@ejemplo.com" }} />);
+  completarCampos();
+  seleccionarArchivo();
+  enviar();
+
+  const vistaPrevia = await screen.findByRole("img", {
+    name: /vista previa firebase storage/i
+  });
+  expect(vistaPrevia).toHaveAttribute("src", URL_DESCARGA);
+});
